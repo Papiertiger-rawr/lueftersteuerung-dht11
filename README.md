@@ -25,7 +25,14 @@ Die Temperatur wird alle 2 Sekunden ausgelesen. Die zeitliche Steuerung erfolgt 
 
 ## Bilder der verwendeten Bauteile
 
-Die verwendeten Komponenten sind auf den folgenden Bildern zu sehen.
+### ESP32
+![ESP32](ESP-32.jpg)
+
+### Temperatursensor DHT11
+![DHT11](DHT11.jpg)
+
+### Lüfter
+![Lüfter](fan.jpg)
 
 ## Schaltplan
 Der Schaltplan wird im Ordner docs bereitgestellt.
